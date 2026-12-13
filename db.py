@@ -1,16 +1,3 @@
-"""Small helper used by this project. You don't need to change it.
-
-What it does:
-- connect() opens an in-memory DuckDB database and runs every query in
-  queries.sql whose name starts with "setup_". Those queries load the CSV
-  files from ./data into tables.
-- run(con, "query_name") runs one named query from queries.sql and returns
-  the result as a pandas DataFrame.
-
-Run this file on its own to print every query's result in your terminal:
-
-    python db.py
-"""
 import re
 from pathlib import Path
 

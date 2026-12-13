@@ -1,11 +1,3 @@
--- Project 1: E-commerce Sales Dashboard (Olist)
--- Every block starting with "-- name:" is one query.
--- Olist is split into many tables, like a real company database:
---   orders -> order_items (what was bought) -> products -> category translation
---   orders -> payments, reviews, customers
--- setup_ joins them into two easy tables: order_facts (one row per order) and item_facts.
-
--- name: setup_1_item_facts
 CREATE TABLE item_facts AS
 SELECT
     i.order_id,
